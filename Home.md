@@ -1,0 +1,2 @@
+Welcome to the Test wiki!
+![](https://yandex.by/images/search?pos=18&img_url=https%3A%2F%2Fimg-blog.csdnimg.cn%2F2019080616190492.png%3Fx-oss-process%3Dimage%2Fwatermark%2Ctype_ZmFuZ3poZW5naGVpdGk%2Cshadow_10%2Ctext_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L2phY2tfd2FuZzEyODgwMQ%3D%3D%2Csize_16%2Ccolor_FFFFFF%2Ct_70&text=%D0%B3%D0%B8%D1%82%D0%BD%D0%B0%D0%B1&rpt=simage)
